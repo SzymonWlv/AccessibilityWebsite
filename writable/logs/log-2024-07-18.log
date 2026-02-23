@@ -1,0 +1,238 @@
+ERROR - 2024-07-18 08:53:03 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:173
+Stack trace:
+#0 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(173): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'accessibilitywe...', 3306, '', 0)
+#1 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 /Users/Szymon/Desktop/6CS007/app/Controllers/Home.php(14): CodeIgniter\BaseModel->first()
+#7 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(934): App\Controllers\Home->index()
+#8 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Users/Szymon/Desktop/6CS007/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#11 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Commands/Server/rewrite.php(47): require_once('/Users/Szymon/D...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:218
+Stack trace:
+#0 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#4 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/BaseModel.php(656): CodeIgniter\Model->doFirst()
+#5 /Users/Szymon/Desktop/6CS007/app/Controllers/Home.php(14): CodeIgniter\BaseModel->first()
+#6 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(934): App\Controllers\Home->index()
+#7 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /Users/Szymon/Desktop/6CS007/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Commands/Server/rewrite.php(47): require_once('/Users/Szymon/D...')
+#11 {main}
+CRITICAL - 2024-07-18 08:53:03 --> Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+in SYSTEMPATH/Database/BaseConnection.php on line 427.
+ 1 SYSTEMPATH/Database/BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `id` IS NULL
+ LIMIT 1', [], false)
+ 3 SYSTEMPATH/Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 5 APPPATH/Controllers/Home.php(14): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Home->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Commands/Server/rewrite.php(47): require_once('FCPATH/index.php')
+INFO - 2024-07-18 08:53:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-07-18 08:53:31 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:173
+Stack trace:
+#0 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php(173): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'accessibilitywe...', 3306, '', 0)
+#1 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#5 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/BaseModel.php(656): CodeIgniter\Model->doFirst()
+#6 /Users/Szymon/Desktop/6CS007/app/Controllers/Home.php(14): CodeIgniter\BaseModel->first()
+#7 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(934): App\Controllers\Home->index()
+#8 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Users/Szymon/Desktop/6CS007/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#11 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Commands/Server/rewrite.php(47): require_once('/Users/Szymon/D...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/MySQLi/Connection.php:218
+Stack trace:
+#0 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Database/BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+#4 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/BaseModel.php(656): CodeIgniter\Model->doFirst()
+#5 /Users/Szymon/Desktop/6CS007/app/Controllers/Home.php(14): CodeIgniter\BaseModel->first()
+#6 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(934): App\Controllers\Home->index()
+#7 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /Users/Szymon/Desktop/6CS007/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Commands/Server/rewrite.php(47): require_once('/Users/Szymon/D...')
+#11 {main}
+CRITICAL - 2024-07-18 08:53:31 --> Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+in SYSTEMPATH/Database/BaseConnection.php on line 427.
+ 1 SYSTEMPATH/Database/BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `id` IS NULL
+ LIMIT 1', [], false)
+ 3 SYSTEMPATH/Model.php(268): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH/BaseModel.php(656): CodeIgniter\Model->doFirst()
+ 5 APPPATH/Controllers/Home.php(14): CodeIgniter\BaseModel->first()
+ 6 SYSTEMPATH/CodeIgniter.php(934): App\Controllers\Home->index()
+ 7 SYSTEMPATH/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Commands/Server/rewrite.php(47): require_once('FCPATH/index.php')
+INFO - 2024-07-18 08:54:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:34:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:34:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:34:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:35:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:35:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:35:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:35:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:36:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:56:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:56:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:56:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:56:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:56:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-07-18 09:57:21 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Unable to connect to smtp.gmail.com:587 (Operation timed out) in /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php:1863
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): Un...', '/Users/Szymon/D...', 1863)
+#1 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1863): fsockopen('smtp.gmail.com', 587, NULL, NULL, 5)
+#2 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /Users/Szymon/Desktop/6CS007/app/Controllers/Dashboard.php(48): CodeIgniter\Email\Email->send()
+#6 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(934): App\Controllers\Dashboard->sendMail()
+#7 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#8 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /Users/Szymon/Desktop/6CS007/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Commands/Server/rewrite.php(47): require_once('/Users/Szymon/D...')
+#11 {main}
+ERROR - 2024-07-18 09:57:21 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2024-07-18 09:57:21 --> 
+INFO - 2024-07-18 09:57:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:57:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-07-18 09:57:38 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Unable to connect to smtp.gmail.com:587 (Operation timed out) in /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php:1863
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): Un...', '/Users/Szymon/D...', 1863)
+#1 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1863): fsockopen('smtp.gmail.com', 587, NULL, NULL, 5)
+#2 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /Users/Szymon/Desktop/6CS007/app/Controllers/Dashboard.php(48): CodeIgniter\Email\Email->send()
+#6 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(934): App\Controllers\Dashboard->sendMail()
+#7 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#8 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /Users/Szymon/Desktop/6CS007/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Commands/Server/rewrite.php(47): require_once('/Users/Szymon/D...')
+#11 {main}
+ERROR - 2024-07-18 09:57:38 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2024-07-18 09:57:38 --> 
+INFO - 2024-07-18 09:57:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:57:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-07-18 09:58:33 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Unable to connect to smtp.gmail.com:587 (Operation timed out) in /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php:1863
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): Un...', '/Users/Szymon/D...', 1863)
+#1 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1863): fsockopen('smtp.gmail.com', 587, NULL, NULL, 5)
+#2 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /Users/Szymon/Desktop/6CS007/app/Controllers/Dashboard.php(48): CodeIgniter\Email\Email->send()
+#6 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(934): App\Controllers\Dashboard->sendMail()
+#7 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#8 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /Users/Szymon/Desktop/6CS007/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Commands/Server/rewrite.php(47): require_once('/Users/Szymon/D...')
+#11 {main}
+ERROR - 2024-07-18 09:58:33 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2024-07-18 09:58:33 --> 
+INFO - 2024-07-18 09:58:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:58:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-07-18 09:59:28 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Unable to connect to smtp.gmail.com:587 (Operation timed out) in /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php:1863
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): Un...', '/Users/Szymon/D...', 1863)
+#1 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1863): fsockopen('smtp.gmail.com', 587, NULL, NULL, 5)
+#2 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /Users/Szymon/Desktop/6CS007/app/Controllers/Dashboard.php(48): CodeIgniter\Email\Email->send()
+#6 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(934): App\Controllers\Dashboard->sendMail()
+#7 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#8 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /Users/Szymon/Desktop/6CS007/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Commands/Server/rewrite.php(47): require_once('/Users/Szymon/D...')
+#11 {main}
+ERROR - 2024-07-18 09:59:28 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2024-07-18 09:59:28 --> 
+INFO - 2024-07-18 09:59:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 09:59:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-07-18 10:03:38 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Unable to connect to smtp.gmail.com:587 (Operation timed out) in /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php:1863
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): Un...', '/Users/Szymon/D...', 1863)
+#1 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1863): fsockopen('smtp.gmail.com', 587, NULL, NULL, 5)
+#2 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /Users/Szymon/Desktop/6CS007/app/Controllers/Dashboard.php(48): CodeIgniter\Email\Email->send()
+#6 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(934): App\Controllers\Dashboard->sendMail()
+#7 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#8 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /Users/Szymon/Desktop/6CS007/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Commands/Server/rewrite.php(47): require_once('/Users/Szymon/D...')
+#11 {main}
+ERROR - 2024-07-18 10:03:38 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2024-07-18 10:03:38 --> 
+INFO - 2024-07-18 10:03:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 10:03:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-07-18 10:04:17 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Unable to connect to smtp.gmail.com:587 (Operation timed out) in /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php:1863
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): Un...', '/Users/Szymon/D...', 1863)
+#1 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1863): fsockopen('smtp.gmail.com', 587, NULL, NULL, 5)
+#2 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /Users/Szymon/Desktop/6CS007/app/Controllers/Dashboard.php(48): CodeIgniter\Email\Email->send()
+#6 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(934): App\Controllers\Dashboard->sendMail()
+#7 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#8 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /Users/Szymon/Desktop/6CS007/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Commands/Server/rewrite.php(47): require_once('/Users/Szymon/D...')
+#11 {main}
+ERROR - 2024-07-18 10:04:17 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2024-07-18 10:04:17 --> 
+INFO - 2024-07-18 10:04:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 10:04:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 10:09:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 10:09:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 10:09:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-07-18 10:09:53 --> Email: sendWithSmtp throwed ErrorException: fsockopen(): Unable to connect to smtp.gmail.com:587 (Operation timed out) in /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php:1863
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'fsockopen(): Un...', '/Users/Szymon/D...', 1863)
+#1 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1863): fsockopen('smtp.gmail.com', 587, NULL, NULL, 5)
+#2 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1782): CodeIgniter\Email\Email->SMTPConnect()
+#3 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1667): CodeIgniter\Email\Email->sendWithSmtp()
+#4 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Email/Email.php(1565): CodeIgniter\Email\Email->spoolEmail()
+#5 /Users/Szymon/Desktop/6CS007/app/Controllers/Dashboard.php(48): CodeIgniter\Email\Email->send()
+#6 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(934): App\Controllers\Dashboard->sendMail()
+#7 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#8 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 /Users/Szymon/Desktop/6CS007/public/index.php(67): CodeIgniter\CodeIgniter->run()
+#10 /Users/Szymon/Desktop/6CS007/vendor/codeigniter4/framework/system/Commands/Server/rewrite.php(47): require_once('/Users/Szymon/D...')
+#11 {main}
+ERROR - 2024-07-18 10:09:53 --> Email: Unable to send email using SMTP. Your server might not be configured to send mail using this method.
+ERROR - 2024-07-18 10:09:53 --> 
+INFO - 2024-07-18 10:09:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 10:09:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 10:10:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-07-18 10:10:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

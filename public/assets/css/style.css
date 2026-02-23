@@ -1,0 +1,16 @@
+/* MAIN BACKGROUND */
+body {
+	background-color: #878e9a;
+}
+
+/* STYLE AFTER LOGIN */
+#username, #register, #profile {
+	padding: 100px 0 150px 0;
+}
+#user_details{
+		padding: 100px 0 300px 0;
+}
+#register.container {
+	padding-top: 200px;
+	height: 1000px; 
+}
